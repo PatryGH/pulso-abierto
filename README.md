@@ -61,5 +61,5 @@ Vercel detecta Vite automáticamente: comando de build `npm run build`, director
 - **Pruebas ejecutadas:** `npm test` → 5 archivos, 18 pruebas, todas correctas.
 - **Build generado correctamente:** `npm run build` (`tsc -b` + `vite build`) sin errores.
 - **Preview comprobado:** `npm run preview` — carga, consulta, navegación al detalle, recarga de la ruta de detalle, favoritos persistentes, validación del formulario, vista móvil (375 px) y escritorio (1280 px), sin errores en la consola.
-- **Despliegue realizado:** Vercel — REEMPLAZAR-CON-URL-DE-VERCEL
+- **Despliegue realizado:** Vercel — https://pulso-abierto-ten-wine.vercel.app
 - **Fecha de verificación:** 06/12/2026
