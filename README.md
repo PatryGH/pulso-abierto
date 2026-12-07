@@ -2,7 +2,7 @@
 
 Aplicación web que consulta las cotizaciones de **Bitcoin, Ethereum y Solana** en dólares (USD) mediante la API pública de CoinGecko. Permite buscar y ordenar, ver el detalle de cada criptomoneda y marcar favoritas, que se conservan al recargar la página.
 
-**Aplicación publicada:** https://REEMPLAZAR-CON-URL-DE-VERCEL.vercel.app
+**Aplicación publicada:** https://pulso-abierto-ten-wine.vercel.app
 
 ## Tecnologías principales
 
@@ -51,6 +51,7 @@ Vercel detecta Vite automáticamente: comando de build `npm run build`, director
 **Cambio realizado:** se movió `filterAndSort` sin modificar su lógica a `src/utils/filterAndSort.ts` y `HomePage.tsx` ahora la importa. Se agregó `src/utils/filterAndSort.test.ts` con pruebas unitarias directas (búsqueda vacía, filtro por nombre o símbolo, orden por precio, orden por variación con datos faltantes e inmutabilidad del arreglo original).
 
 **Cómo se comprobó que no hubo regresiones:**
+
 - `npm test`: las 13 pruebas existentes (incluidas las de `HomePage`) siguen pasando, más las 5 nuevas (18 en total).
 - `npm run lint` y `npm run build` terminan sin errores ni advertencias.
 - Con `npm run preview` se repitió la consulta, el ordenamiento, el detalle, los favoritos y el formulario, con el mismo comportamiento que antes.
